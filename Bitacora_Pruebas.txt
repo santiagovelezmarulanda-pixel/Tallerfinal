@@ -1,0 +1,646 @@
+BITACORA DE PRUEBAS - SISTEMA BANCARIO POR CONSOLA
+Fecha de prueba: 25/12/2026
+Compilador: g++ con estandar C++17
+Comando: g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o banco
+Resultado de compilacion: exitosa, sin advertencias.
+Resultado de ejecucion: codigo de salida 0.
+
+CASOS EJECUTADOS
+1. Login de administrador con admin/admin123: correcto.
+2. Creacion de trabajador por el administrador: correcto.
+3. Login de trabajador: correcto.
+4. Creacion de cliente por el trabajador: correcto.
+5. Apertura de cuenta de ahorros y cuenta corriente: correcto.
+6. Login de cliente: correcto.
+7. Consignacion en cuenta de ahorros: correcta.
+8. Transferencia entre cuentas propias: correcta.
+9. Inscripcion de destinatario de otro banco y transferencia simulada: correcta.
+10. Pago de servicio simulado: correcto.
+11. Programacion de transferencia recurrente: correcta.
+12. Creacion de domiciliacion: correcta.
+13. Solicitud de cheque con bloqueo de fondos: correcta.
+14. Registro de PQR por el cliente y respuesta por trabajador: correcto.
+15. Generacion de extracto mensual: correcto.
+16. Generacion de comprobante individual: correcto.
+17. Retiro por cajero con tarjeta: correcto.
+18. Aplicacion de transferencia recurrente por trabajador: correcta.
+19. Procesamiento de debito automatico: correcto.
+20. Aplicacion de canje pendiente: correcto.
+21. Generacion de certificado de cliente: correcto.
+
+FRAGMENTOS DE LA EJECUCION REAL
+--- Inicio de sesion y creacion de roles ---
+Opcion: Usuario: Clave: Nombre (sin espacios): Cargo: Trabajador creado.
+Opcion: Usuario: Clave: Nombre (sin espacios): Documento: Telefono: Cliente creado.
+Opcion: Usuario del cliente: Alias de la cuenta: Cuenta de ahorros: 1001
+Opcion: Usuario del cliente: Alias de la cuenta: Cuenta corriente: 1002
+Opcion: Cuenta para consignar: Valor: Fecha y hora (DD/MM/AAAA-HH:MM): Consignacion realizada.
+Opcion: Fecha y hora (DD/MM/AAAA-HH:MM): Cuenta de origen: Cuenta destino: Valor: Transferencia realizada.
+Opcion: Fecha y hora (DD/MM/AAAA-HH:MM): Cuenta de origen: Cuenta destino: Valor: Transferencia interbancaria aplicada (simulacion) a BANCOX.
+Opcion: Cuenta: Tipo (SERVICIO/PSE/QR/IMPUESTO/CREDITO): Referencia: Valor: Fecha y hora (DD/MM/AAAA-HH:MM): Pago simulado aplicado.
+Opcion: Cuenta origen: Cuenta destino: Valor: Fecha programada (DD/MM/AAAA): Frecuencia (UNICA, QUINCENAL o MENSUAL): Transferencia programada. El trabajador debe aplicarla en la fecha indicada.
+Opcion: Cuenta: Servicio: Valor recurrente: Tope maximo autorizado: Debito automatico autorizado. El trabajador lo procesa en la fecha de vencimiento.
+Opcion: Valor del cheque: Cheque creado: CH1
+Opcion: Describa su solicitud (una palabra): PQR registrada.
+Opcion: Numero de cuenta: Mes a consultar (MM/AAAA) o TODOS: Extracto generado en extracto.txt
+Opcion: Numero de cuenta: Numero del movimiento: Comprobante creado en comprobante.txt
+Opcion: Numero de cuenta: Valor a retirar: Fecha y hora (DD/MM/AAAA-HH:MM): Retiro realizado.
+Numero de PQR para responder (0 salir): Respuesta (una palabra): PQR actualizada.
+Opcion: Fecha para aplicar (DD/MM/AAAA): Transferencia recurrente aplicada.
+Opcion: Fecha de proceso (DD/MM/AAAA-HH:MM): Debito automatico aplicado: AGUA
+Opcion: Fecha y hora (DD/MM/AAAA-HH:MM): Canje aplicado: CH1
+Opcion: Usuario del cliente: Certificado creado en certificado.txt
+
+SALIDA DE CONSOLA COMPLETA
+
+=================================
+       BANCO UNIVALLE
+=================================
+1. Iniciar sesion
+0. Salir
+Opcion: Usuario: Clave: 
+===== ADMINISTRADOR =====
+1. Crear trabajador
+2. Listar trabajadores
+3. Desactivar trabajador
+0. Salir
+Opcion: Usuario: Clave: Nombre (sin espacios): Cargo: Trabajador creado.
+
+===== ADMINISTRADOR =====
+1. Crear trabajador
+2. Listar trabajadores
+3. Desactivar trabajador
+0. Salir
+Opcion: 
+=================================
+       BANCO UNIVALLE
+=================================
+1. Iniciar sesion
+0. Salir
+Opcion: Usuario: Clave: 
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Usuario: Clave: Nombre (sin espacios): Documento: Telefono: Cliente creado.
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Usuario del cliente: Alias de la cuenta: Cuenta de ahorros: 1001
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Usuario del cliente: Alias de la cuenta: Cuenta corriente: 1002
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: 
+=================================
+       BANCO UNIVALLE
+=================================
+1. Iniciar sesion
+0. Salir
+Opcion: Usuario: Clave: 
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Cuenta para consignar: Valor: Fecha y hora (DD/MM/AAAA-HH:MM): Consignacion realizada.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Fecha y hora (DD/MM/AAAA-HH:MM): Cuenta de origen: Cuenta destino: Valor: Transferencia realizada.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Nombre del destinatario: Titular: Banco (escriba UNIVALLE si es de este banco): Numero de cuenta: Destinatario inscrito.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Fecha y hora (DD/MM/AAAA-HH:MM): Cuenta de origen: Cuenta destino: Valor: Transferencia interbancaria aplicada (simulacion) a BANCOX.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Cuenta: Tipo (SERVICIO/PSE/QR/IMPUESTO/CREDITO): Referencia: Valor: Fecha y hora (DD/MM/AAAA-HH:MM): Pago simulado aplicado.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Cuenta origen: Cuenta destino: Valor: Fecha programada (DD/MM/AAAA): Frecuencia (UNICA, QUINCENAL o MENSUAL): Transferencia programada. El trabajador debe aplicarla en la fecha indicada.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Cuenta: Servicio: Valor recurrente: Tope maximo autorizado: Debito automatico autorizado. El trabajador lo procesa en la fecha de vencimiento.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Cuenta corriente: 
+1. Solicitar cheque
+2. Listar cheques
+3. Orden de no pago
+4. Marcar cheque pagado
+5. Consultar sobregiro
+0. Volver
+Opcion: Valor del cheque: Cheque creado: CH1
+
+1. Solicitar cheque
+2. Listar cheques
+3. Orden de no pago
+4. Marcar cheque pagado
+5. Consultar sobregiro
+0. Volver
+Opcion: 
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Describa su solicitud (una palabra): PQR registrada.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Numero de cuenta: Mes a consultar (MM/AAAA) o TODOS: Extracto generado en extracto.txt
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Numero de cuenta: Numero del movimiento: Comprobante creado en comprobante.txt
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: Numero de cuenta: Valor a retirar: Fecha y hora (DD/MM/AAAA-HH:MM): Retiro realizado.
+
+===== CLIENTE: Juan =====
+1. Consultar cuentas y saldos
+2. Historial de movimientos
+3. Filtrar movimientos
+4. Transferir a cuenta propia o inscrita
+5. Inscribir cuenta destino
+6. Programar transferencia
+7. Pagar servicio
+8. Funciones de ahorros (interes/bolsillos)
+9. Funciones de corriente (cheques)
+10. Gestionar tarjeta debito
+11. Seguridad, alertas y dispositivos
+12. Registrar PQR
+13. Solicitar cierre de cuenta
+14. Generar extracto
+15. Consignar dinero
+16. Cambiar alias de cuenta
+17. Transferencia interbancaria simulada
+18. Crear debito automatico
+19. Ver/cancelar debitos automaticos
+20. Marcar cuenta principal
+21. Generar comprobante de movimiento
+22. Retirar dinero con tarjeta
+23. Gestionar transferencias programadas
+24. Eliminar destinatario
+0. Cerrar sesion
+Opcion: 
+=================================
+       BANCO UNIVALLE
+=================================
+1. Iniciar sesion
+0. Salir
+Opcion: Usuario: Clave: 
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: 1. cli1 | Problema | PENDIENTE | Respuesta: Sin respuesta
+Numero de PQR para responder (0 salir): Respuesta (una palabra): PQR actualizada.
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Fecha para aplicar (DD/MM/AAAA): Transferencia recurrente aplicada.
+Ingrese la siguiente fecha programada: 
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Fecha de proceso (DD/MM/AAAA-HH:MM): Debito automatico aplicado: AGUA
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Fecha y hora (DD/MM/AAAA-HH:MM): Canje aplicado: CH1
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: Usuario del cliente: Certificado creado en certificado.txt
+
+===== TRABAJADOR =====
+1. Crear cliente
+2. Abrir cuenta de ahorros
+3. Abrir cuenta corriente
+4. Listar clientes y cuentas
+5. Bloquear/desbloquear cuenta
+6. Aplicar intereses
+7. Gestionar PQR
+8. Aplicar transferencias programadas
+9. Generar certificado de cliente
+10. Procesar debitos automaticos
+11. Bloquear dinero de una cuenta
+12. Liberar dinero bloqueado
+13. Aplicar canjes pendientes
+0. Salir
+Opcion: 
+=================================
+       BANCO UNIVALLE
+=================================
+1. Iniciar sesion
+0. Salir
+Opcion: Gracias por utilizar Banco Univalle.
+
+El sistema bancario ha finalizado. Los datos de esta sesion se borran.

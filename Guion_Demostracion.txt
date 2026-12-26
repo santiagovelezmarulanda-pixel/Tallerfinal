@@ -1,0 +1,42 @@
+GUION DE DEMOSTRACION DEL SISTEMA BANCARIO
+
+Credenciales iniciales del administrador:
+Usuario: admin
+Clave: admin123
+
+1. ADMINISTRADOR
+- Iniciar el programa y entrar como admin.
+- Crear un trabajador con usuario, clave, nombre y cargo.
+- Mostrar el listado de trabajadores.
+- Cerrar sesion.
+
+2. TRABAJADOR
+- Iniciar sesion con el trabajador creado.
+- Crear un cliente con usuario, clave y datos personales.
+- Abrirle una cuenta de ahorros y una cuenta corriente.
+- Mostrar el listado de clientes y cuentas.
+- Cerrar sesion.
+
+3. CLIENTE
+- Iniciar sesion con el cliente creado.
+- Consultar las cuentas y saldos.
+- Consignar dinero en una cuenta.
+- Realizar una transferencia entre sus cuentas.
+- Registrar un destinatario y probar una transferencia simulada.
+- Realizar un pago de servicio o PSE/QR simulado.
+- Consultar el historial y filtrar movimientos.
+- Generar un extracto y un comprobante.
+- Probar intereses y bolsillos en ahorros.
+- Probar un cheque y consultar el sobregiro en corriente.
+- Congelar/descongelar la tarjeta, cambiar PIN y generar OTP.
+- Registrar una PQR.
+- Crear una domiciliacion.
+
+4. VOLVER COMO TRABAJADOR
+- Consultar y responder la PQR.
+- Aplicar una transferencia programada en su fecha.
+- Procesar debitos automaticos.
+- Aplicar canjes pendientes.
+- Generar un certificado del cliente.
+
+Nota: las fechas se ingresan en formato DD/MM/AAAA-HH:MM, excepto la fecha programada, que se ingresa como DD/MM/AAAA. Las operaciones externas son simuladas.
